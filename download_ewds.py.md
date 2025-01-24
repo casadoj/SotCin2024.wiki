@@ -3,11 +3,10 @@ This tool allows to download the GloFASv4 long-term run simulation from the Earl
 ## Usage
 
 ```Python
-usage: python downloa_ewds.py [-h] -i INPUT -m MASK -s STATISTIC -o OUTPUT -a AREA [-W]
+usage: python download_ewds.py [-h] -p PATH -v VAR [-s START] [-e END]
 
-Utility to compute catchment statistics from (multiple) NetCDF files.
-The mask map is a NetCDF file with values in the area of interest and NaN elsewhere.
-The area map is optional and accounts for varying pixel area with latitude.
+Download the GloFAS4 historical simulation from the Early Warning Data Store.
+The filter is based on the variable and the start and end of the period of interest.
 
 options:
   -h, --help
@@ -21,7 +20,7 @@ options:
                             * sd:    snow depth water equivalent (km/m2)
                             * swi:   soil wetness index (-)
   -s START, --start START
-                          start year for data download
+                          start year for data download. Default is 1979
   -e END, --end END
-                          end year for data download
+                          end year for data download. Default is the last year
 ```
