@@ -1,1 +1,1 @@
-This tool computes the average of the historical run. The input are the NetCDF files downloaded with [`download_ewds.py`](#download_ewds.py)
+This tool computes the average of the historical run. The input are the NetCDF files downloaded with [`download_ewds.py`](https://github.com/casadoj/SotCin2024/wiki/download_ewds.py)
