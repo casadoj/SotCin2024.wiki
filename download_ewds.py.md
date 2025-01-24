@@ -2,7 +2,7 @@ This tool allows to download the GloFASv4 long-term run simulation from the Earl
 
 ## Usage
 
-```Python
+```txt
 usage: python download_ewds.py [-h] -p PATH -v VAR [-s START] [-e END]
 
 Download the GloFAS4 historical simulation from the Early Warning Data Store.
