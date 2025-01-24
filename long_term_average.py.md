@@ -19,7 +19,7 @@ options:
                             sd:    snow depth water equivalent (km/m2)
                             swir:  soil wetness index (-)
   -s START, --start START
-                          start date (format: YYYY-MM-DD). Default is 1991-01-02
+                          start date (format: YYYY-MM-DD). Default is 1991-01-01
   -e END, --end END
-                          end date (format: YYYY-MM-DD). Default is 2021-01-01
+                          end date (format: YYYY-MM-DD). Default is 2020-12-31
 ```
