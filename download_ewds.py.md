@@ -15,10 +15,10 @@ options:
                           base path where the data will be saved
   -v VAR, --var VAR
                           variable to be downloaded:
-                            * dis24: river discharge in the last 24 hours (m3/s)
-                            * rowe:  runoff water equivalent (km/m2)
-                            * sd:    snow depth water equivalent (km/m2)
-                            * swir:   soil wetness index (-)
+                            dis24: river discharge in the last 24 hours (m3/s)
+                            rowe:  runoff water equivalent (km/m2)
+                            sd:    snow depth water equivalent (km/m2)
+                            swir:  soil wetness index (-)
   -s START, --start START
                           start year for data download. Default is 1979
   -e END, --end END
