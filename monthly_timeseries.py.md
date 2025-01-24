@@ -20,7 +20,7 @@ options:
                             swir:  soil wetness index (-)
                           Default is 'rowe'
   -s START, --start START
-                          start date (format: YYYY-MM-DD). Default is 1991-01-01
+                          start date (format: YYYY-MM-DD). Default is 1979-01-01
   -e END, --end END
-                          end date (format: YYYY-MM-DD). Default is 2020-12-31
+                          end date (format: YYYY-MM-DD). Default is 2024-12-31
 ```
