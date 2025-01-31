@@ -23,8 +23,8 @@ key: xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 
 Copy those two lines and create a file named _.cdsapirc_:
 
-* If you're using **Linux**, the file must be saved in _$HOME/.cdsapirc_.
-* If you're using **Windows**, the file must be saved in _C:\Users\USERNAME\\.cdsapirc_.
+* If you're using **Linux**, the file must be saved in _$HOME/.cdsapirc_
+* If you're using **Windows**, the file must be saved in _C:\Users\USERNAME\\.cdsapirc_
 
 ## Usage
 
